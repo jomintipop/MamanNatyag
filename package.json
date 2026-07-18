@@ -1,0 +1,12 @@
+{
+  "name": "esp32-koyeb-streamer",
+  "version": "1.0.0",
+  "description": "HQ audio recorder on Koyeb",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}
